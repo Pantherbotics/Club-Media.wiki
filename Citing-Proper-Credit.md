@@ -1,0 +1,1 @@
+This tutorial will explain how to find detailed information about the author and date taken for each photo and video and audio file, as well as how to set up your windows folder view style so it is displayed natively.
